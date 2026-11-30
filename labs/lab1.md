@@ -34,10 +34,10 @@ In this lab you will:
 ## Prerequisites
 
 Install on your machine (versions are floors, newer is fine):
-- Git **2.49+** (`git --version`)
-- Go **1.24+** (`go version`)
-- An OpenSSH client (`ssh -V`)
-- A GitHub *or* GitLab account with SSH key uploaded
+[X]- Git **2.49+** (`git --version`)
+[X]- Go **1.24+** (`go version`)
+[X]- An OpenSSH client (`ssh -V`)
+[X]- A GitHub *or* GitLab account with SSH key uploaded
 
 ---
 
@@ -49,7 +49,7 @@ Install on your machine (versions are floors, newer is fine):
 
 Pick **one** path that works for you:
 
-- 🐙 **GitHub:** `https://github.com/inno-devops-labs/DevOps-Intro` → click **Fork**
+[X]- 🐙 **GitHub:** `https://github.com/inno-devops-labs/DevOps-Intro` → click **Fork**
 - 🦊 **GitLab:** clone-mirror at `https://gitlab.pg.innopolis.university/d.creed/DevOps-Intro` → click **Fork**
 
 Clone your fork locally and add the upstream remote:
@@ -75,8 +75,9 @@ curl -s http://localhost:8080/health | python3 -m json.tool
 curl -s http://localhost:8080/notes  | python3 -m json.tool
 curl -s -X POST http://localhost:8080/notes \
   -H 'Content-Type: application/json' \
-  -d '{"title":"hello","body":"first POST"}' | python3 -m json.tool
+  -d '{"title":"hello","body":"First POST"}' | python3 -m json.tool
 ```
+NOte: \is used to help you go to the next line. type \ and press Enter
 
 You should see 4 seed notes, then 5 after the POST. Capture the output for your submission.
 
